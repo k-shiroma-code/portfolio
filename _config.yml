@@ -6,7 +6,7 @@ linkedin: https://www.linkedin.com/in/k-shiroma
 email: kyleshiroma77@gmail.com
 show_downloads: true
 url: "https://k-shiroma-code.github.io"
-baseurl: ""
+baseurl: "/portfolio"
 
 # Build settings
 markdown: kramdown
