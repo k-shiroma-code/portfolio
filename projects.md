@@ -554,16 +554,9 @@ permalink: /projects/
     <div class="timeline-scroll" id="tlScroll">
       <button class="tl-card" data-target="proj-energy-ds3">
         <div class="tl-icon">⚡</div>
-        <div class="tl-date">Jan 2026 — Present</div>
+        <div class="tl-date">Jan 2026 — Mar 2026</div>
         <div class="tl-title">Global Energy Dashboard</div>
         <p class="tl-blurb">EV adoption vs. oil import dependencies across countries.</p>
-      </button>
-
-      <button class="tl-card" data-target="proj-grid-load">
-        <div class="tl-icon">🔌</div>
-        <div class="tl-date">2025</div>
-        <div class="tl-title">Grid Load Forecasting</div>
-        <p class="tl-blurb">14-day CA electricity demand prediction across 4 utilities.</p>
       </button>
 
       <button class="tl-card" data-target="proj-evocharge">
@@ -585,13 +578,6 @@ permalink: /projects/
         <div class="tl-date">2024</div>
         <div class="tl-title">Customer Segmentation</div>
         <p class="tl-blurb">RFM analysis on 500K+ retail transactions; 5 segments uncovered.</p>
-      </button>
-
-      <button class="tl-card" data-target="proj-heart">
-        <div class="tl-icon">❤️</div>
-        <div class="tl-date">2024</div>
-        <div class="tl-title">Heart Disease Prediction</div>
-        <p class="tl-blurb">ML pipeline with SMOTE for +20% minority-class recall.</p>
       </button>
 
       <button class="tl-card" data-target="proj-uefa">
@@ -645,7 +631,7 @@ permalink: /projects/
   </div>
 
   <p class="contribution-note">
-    Role: Consultant — Energy Transitions · Data Science Student Society (DS3) @ UC San Diego · Jan 2026 – Present
+    Role: Consultant — Energy Transitions · Data Science Student Society (DS3) @ UC San Diego · Jan 2026 – Mar 2026
   </p>
 
   <div class="project-links">
@@ -660,76 +646,7 @@ permalink: /projects/
   </div>
 </article>
 
-<!-- 2. Grid Load Forecasting -->
-<article class="project-card" id="proj-grid-load">
-  <div class="project-header">
-    <h2 class="project-title">Grid Load Forecasting Dashboard</h2>
-  </div>
-
-  <p class="project-description">
-    A full-stack web application featuring global weather data and California grid load forecasting using machine learning. The dashboard predicts 14-day electricity demand across 4 California service areas using ensemble models trained on 315,648 observations.
-  </p>
-
-  <div class="tech-stack">
-    <span class="tech-tag">React</span>
-    <span class="tech-tag">Astro</span>
-    <span class="tech-tag">FastAPI</span>
-    <span class="tech-tag">Python</span>
-    <span class="tech-tag">scikit-learn</span>
-    <span class="tech-tag">Recharts</span>
-    <span class="tech-tag">OpenWeather API</span>
-  </div>
-
-  <div class="project-layout-split">
-    <div>
-      <h3 class="section-header">Model Performance</h3>
-      <table class="model-table">
-        <thead>
-          <tr>
-            <th>Model</th>
-            <th>MAE</th>
-            <th>MAPE</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Gradient Boosting</td>
-            <td class="highlight-value">573 MW</td>
-            <td class="highlight-value">2.26%</td>
-          </tr>
-          <tr>
-            <td>Random Forest</td>
-            <td>577 MW</td>
-            <td>2.29%</td>
-          </tr>
-          <tr>
-            <td>Ridge + Weather</td>
-            <td>840 MW</td>
-            <td>3.41%</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div>
-      <h3 class="section-header">Service Areas</h3>
-      <ul class="service-list">
-        <li><strong>SCE</strong> — Southern California (15M people)</li>
-        <li><strong>PG&E</strong> — Northern & Central CA (16M people)</li>
-        <li><strong>SDG&E</strong> — San Diego Area (3.7M people)</li>
-        <li><strong>VEA</strong> — Nevada/CA Border (45K people)</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="project-links">
-    <a href="https://github.com/k-shiroma-code/Weather-API-Project" target="_blank" rel="noopener" class="project-link primary">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-      View on GitHub
-    </a>
-  </div>
-</article>
-
-<!-- 3. EvoCharge -->
+<!-- 2. EvoCharge -->
 <article class="project-card" id="proj-evocharge">
   <div class="project-header">
     <h2 class="project-title">EvoCharge</h2>
@@ -778,7 +695,7 @@ permalink: /projects/
   </div>
 </article>
 
-<!-- 4. Pulsepanion -->
+<!-- 3. Pulsepanion -->
 <article class="project-card" id="proj-pulsepanion">
   <div class="project-header">
     <h2 class="project-title">Pulsepanion</h2>
@@ -820,7 +737,7 @@ permalink: /projects/
   </div>
 </article>
 
-<!-- 5. Customer Segmentation -->
+<!-- 4. Customer Segmentation -->
 <article class="project-card" id="proj-segmentation">
   <div class="project-header">
     <h2 class="project-title">Customer Segmentation Analytics</h2>
@@ -867,57 +784,7 @@ permalink: /projects/
   </div>
 </article>
 
-<!-- 6. Heart Disease -->
-<article class="project-card" id="proj-heart">
-  <div class="project-header">
-    <h2 class="project-title">Heart Disease Prediction Pipeline</h2>
-  </div>
-
-  <p class="project-description">
-    A machine learning pipeline that predicts cardiovascular risk using the UCI Heart Disease dataset. By addressing class imbalance with SMOTE and applying logistic regression, it achieved a 20% improvement in minority-class recall. The pipeline is designed for production deployment in healthcare analytics contexts.
-  </p>
-
-  <div class="tech-stack">
-    <span class="tech-tag">Python</span>
-    <span class="tech-tag">scikit-learn</span>
-    <span class="tech-tag">SMOTE</span>
-    <span class="tech-tag">Logistic Regression</span>
-    <span class="tech-tag">Healthcare ML</span>
-  </div>
-
-  <div class="stats-grid">
-    <div class="stat-item">
-      <span class="stat-value">+20%</span>
-      <span class="stat-label">Recall Improvement</span>
-    </div>
-    <div class="stat-item">
-      <span class="stat-value">SMOTE</span>
-      <span class="stat-label">Class Balancing</span>
-    </div>
-    <div class="stat-item">
-      <span class="stat-value">UCI</span>
-      <span class="stat-label">Dataset Source</span>
-    </div>
-  </div>
-
-  <div class="media-grid">
-    <div class="media-item">
-      <img src="{{ site.baseurl }}/assets/img/IMG_1668.jpg" alt="Model Performance Metrics">
-    </div>
-    <div class="media-item">
-      <img src="{{ site.baseurl }}/assets/img/Feature_Importance.jpg" alt="Feature Importance Analysis">
-    </div>
-  </div>
-
-  <div class="project-links">
-    <a href="https://github.com/k-shiroma-code/Heart-Disease-ML-Project" target="_blank" rel="noopener" class="project-link primary">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-      View on GitHub
-    </a>
-  </div>
-</article>
-
-<!-- 7. UEFA Euro 2024 -->
+<!-- 5. UEFA Euro 2024 -->
 <article class="project-card" id="proj-uefa">
   <div class="project-header">
     <h2 class="project-title">UEFA Euro 2024 Sports Analytics</h2>

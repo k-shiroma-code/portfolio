@@ -316,7 +316,7 @@ permalink: /
 <div class="narrative-block">
   <span class="narrative-tag">Current Focus</span>
   <p class="narrative-text">
-    Now at <strong>UC San Diego</strong> pursuing Data Science and Mathematics. As an <strong>HDSI Lab 3.0 Fellow</strong>, I build AI-driven, hands-on educational tools for K–12 outreach. Concurrently, I mentor a student consulting cohort directing global energy dashboarding for the UCSD Center for Energy Research via <strong>DS3</strong>, ahead of joining <strong>Southern California Edison</strong> as a Summer Data Science Intern.
+    Now at <strong>UC San Diego</strong> pursuing Data Science and Mathematics. As an <strong>HDSI Lab 3.0 Fellow</strong>, I build AI-driven, hands-on educational tools for K–12 outreach. After consulting on a global energy dashboard for the UCSD Center for Energy Research, I now lead student consulting teams as <strong>Consulting Director</strong> of the Data Science Student Society (<strong>DS3</strong>), and spent summer 2026 as a Data Science Intern at <strong>Southern California Edison</strong>.
   </p>
   <div class="interest-tags">
     <span class="interest-tag">Sports Analytics</span>
