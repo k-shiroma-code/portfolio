@@ -116,8 +116,8 @@ permalink: /projects/
   height: 1px;
   background: linear-gradient(90deg,
     transparent 0%,
-    rgba(169, 68, 95, 0.3) 8%,
-    rgba(169, 68, 95, 0.3) 92%,
+    rgba(var(--accent-rgb), 0.3) 8%,
+    rgba(var(--accent-rgb), 0.3) 92%,
     transparent 100%
   );
 }
@@ -165,8 +165,8 @@ permalink: /projects/
 
 .tl-card.active {
   border-color: var(--accent);
-  background: linear-gradient(135deg, rgba(169, 68, 95, 0.08), rgba(169, 68, 95, 0.02));
-  box-shadow: 0 0 0 1px var(--accent), 0 8px 24px rgba(169, 68, 95, 0.15);
+  background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.08), rgba(var(--accent-rgb), 0.02));
+  box-shadow: 0 0 0 1px var(--accent), 0 8px 24px rgba(var(--accent-rgb), 0.15);
 }
 
 .tl-card.active::after {
@@ -179,7 +179,7 @@ permalink: /projects/
   height: 12px;
   background: var(--accent);
   border-radius: 50%;
-  box-shadow: 0 0 12px 4px rgba(169, 68, 95, 0.5);
+  box-shadow: 0 0 12px 4px rgba(var(--accent-rgb), 0.5);
 }
 
 
@@ -246,8 +246,8 @@ permalink: /projects/
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: linear-gradient(135deg, var(--accent-soft), #F6E3B4);
-  color: var(--text-primary);
+  background: linear-gradient(135deg, var(--accent-soft), var(--badge-end));
+  color: var(--on-pastel);
   font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -271,9 +271,9 @@ permalink: /projects/
 }
 
 .tech-tag {
-  background: #E8F0E2;
-  border: 1px solid #C9DBBE;
-  color: #56763F;
+  background: var(--tag-bg);
+  border: 1px solid var(--tag-border);
+  color: var(--tag-text);
   font-size: 0.8rem;
   font-weight: 500;
   padding: 6px 12px;
@@ -302,7 +302,7 @@ permalink: /projects/
 }
 
 .project-link:hover {
-  background: #FBE4E8;
+  background: var(--hover-wash);
   border-color: var(--accent-soft);
   color: var(--text-primary);
 }
@@ -310,13 +310,13 @@ permalink: /projects/
 .project-link.primary {
   background: var(--accent-soft);
   border-color: var(--accent-soft);
-  color: var(--text-primary);
+  color: var(--on-pastel);
   font-weight: 700;
 }
 
 .project-link.primary:hover {
-  background: #EFADBB;
-  border-color: #EFADBB;
+  background: var(--button-hover);
+  border-color: var(--button-hover);
 }
 
 .stats-grid {
@@ -373,10 +373,10 @@ permalink: /projects/
   color: var(--text-primary);
 }
 
-.model-table tr:hover td { background: #FBE4E8; }
+.model-table tr:hover td { background: var(--hover-wash); }
 
 .highlight-value {
-  color: #56763F;
+  color: var(--tag-text);
   font-weight: 600;
 }
 

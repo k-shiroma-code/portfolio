@@ -75,7 +75,7 @@ permalink: /
   object-fit: cover;
   border-radius: 50%;
   border: 3px solid var(--surface-border);
-  box-shadow: 0 8px 32px rgba(46, 42, 39, 0.15);
+  box-shadow: 0 8px 32px var(--photo-shadow);
   flex-shrink: 0;
   transition: border-color 0.3s ease, transform 0.3s ease;
 }
@@ -98,7 +98,7 @@ permalink: /
 .hero-title {
   font-size: 2.6rem;
   font-weight: 700;
-  color: #26324F;
+  color: var(--text-heading);
   margin: 0 0 6px 0;
   line-height: 1.15;
 }
@@ -195,7 +195,7 @@ permalink: /
 
 .narrative-block:hover::before {
   background: var(--accent);
-  box-shadow: 0 0 12px rgba(169, 68, 95, 0.4);
+  box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.4);
 }
 
 .narrative-tag {
@@ -247,7 +247,7 @@ permalink: /
   font-weight: 500;
   color: var(--accent);
   background: var(--accent-dim);
-  border: 1px solid rgba(169, 68, 95, 0.15);
+  border: 1px solid rgba(var(--accent-rgb), 0.15);
   padding: 5px 12px;
   border-radius: 6px;
   letter-spacing: 0.02em;
@@ -255,8 +255,8 @@ permalink: /
 }
 
 .interest-tag:hover {
-  background: rgba(169, 68, 95, 0.14);
-  border-color: rgba(169, 68, 95, 0.3);
+  background: rgba(var(--accent-rgb), 0.14);
+  border-color: rgba(var(--accent-rgb), 0.3);
 }
 
 /* Responsive */

@@ -167,9 +167,9 @@ permalink: /experience/
 }
 
 .tech-tag {
-  background: #E8F0E2;
-  border: 1px solid #C9DBBE;
-  color: #56763F;
+  background: var(--tag-bg);
+  border: 1px solid var(--tag-border);
+  color: var(--tag-text);
   font-size: 0.8rem;
   font-weight: 500;
   padding: 6px 12px;
