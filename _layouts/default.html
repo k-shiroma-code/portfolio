@@ -10,7 +10,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
@@ -19,19 +19,37 @@
     /* ========================================
        CSS Variables & Base Styles
     ======================================== */
+    /* Japanese pastel palette (traditional color names in comments) */
     :root {
-      --accent: #a78bfa;
-      --accent-soft: #c4b5fd;
-      --accent-glow: rgba(167, 139, 250, 0.15);
-      --surface: #0a0a0a;
-      --surface-elevated: #141414;
-      --surface-border: #222;
-      --surface-hover: #1a1a1a;
-      --text-primary: #f5f5f5;
-      --text-secondary: #a0a0a0;
-      --text-muted: #666;
-      --font-serif: 'Instrument Serif', Georgia, serif;
-      --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --accent: #A9445F;           /* kōbai: deep plum-blossom, readable on paper */
+      --accent-soft: #F4C2CC;      /* sakura: pastel cherry blossom */
+      --accent-softer: #FBE4E8;    /* usu-sakura: palest blossom wash */
+      --accent-glow: rgba(169, 68, 95, 0.12);
+      --matcha: #C9DBBE;           /* matcha pastel */
+      --matcha-deep: #56763F;
+      --ai: #C5CEE6;               /* ai: pastel indigo */
+      --ai-deep: #4A5A8C;
+      --yamabuki: #F6E3B4;         /* yamabuki: soft golden kerria */
+      --surface: #FAF6EF;          /* washi: paper */
+      --surface-elevated: #F3EDE3; /* kinari: unbleached silk */
+      --surface-border: #E6DCCD;
+      --surface-hover: #EFE7DA;
+      --text-primary: #2E2A27;     /* sumi: ink */
+      --text-heading: #26324F;     /* kon: deep indigo */
+      --text-secondary: #5E5650;
+      --text-muted: #736A63;
+      --font-serif: 'Shippori Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+      --font-sans: 'Zen Kaku Gothic New', 'Hiragino Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      color: var(--text-heading);
+    }
+
+    ::selection {
+      background: var(--accent-soft);
+      color: var(--text-primary);
     }
 
     * {
@@ -60,6 +78,63 @@
     }
 
     /* ========================================
+       Japanese Background: faint seigaiha waves + sakura petals
+    ======================================== */
+    .seigaiha-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.55;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 40 20'%3E%3Cdefs%3E%3Cg id='s'%3E%3Ccircle r='19.5' fill='%23FAF6EF' stroke='%23EFE3D6' stroke-width='0.6'/%3E%3Ccircle r='14' fill='none' stroke='%23EFE3D6' stroke-width='0.6'/%3E%3Ccircle r='8.5' fill='none' stroke='%23EFE3D6' stroke-width='0.6'/%3E%3Ccircle r='3' fill='none' stroke='%23EFE3D6' stroke-width='0.6'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23s' x='20' y='0'/%3E%3Cuse href='%23s' x='0' y='10'/%3E%3Cuse href='%23s' x='40' y='10'/%3E%3Cuse href='%23s' x='20' y='20'/%3E%3Cuse href='%23s' x='0' y='30'/%3E%3Cuse href='%23s' x='40' y='30'/%3E%3C/svg%3E");
+      background-size: 80px 40px;
+      /* fade the pattern toward the center so content stays clean */
+      -webkit-mask-image: radial-gradient(ellipse at center, transparent 35%, #000 85%);
+      mask-image: radial-gradient(ellipse at center, transparent 35%, #000 85%);
+    }
+
+    .petal-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .petal {
+      position: absolute;
+      top: -24px;
+      width: 12px;
+      height: 10px;
+      background: linear-gradient(135deg, #FBE4E8, #F4C2CC 60%, #EFADBB);
+      border-radius: 150% 0 150% 0;
+      opacity: 0.85;
+      animation: petalFall linear forwards, petalSway ease-in-out infinite alternate;
+    }
+
+    @keyframes petalFall {
+      to { transform: translateY(110vh) rotate(540deg); }
+    }
+
+    @keyframes petalSway {
+      from { margin-left: -30px; }
+      to   { margin-left: 30px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .petal-layer { display: none; }
+    }
+
+    .main-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .site-footer {
+      z-index: 1;
+    }
+
+    /* ========================================
        Container
     ======================================== */
     .container {
@@ -76,10 +151,22 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(10, 10, 10, 0.85);
+      background: rgba(250, 246, 239, 0.88);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--surface-border);
+    }
+
+    /* Thin sakura-to-matcha stripe under the header, like a noren edge */
+    .site-header::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -3px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent-soft), var(--yamabuki), var(--matcha), var(--ai));
+      opacity: 0.8;
     }
 
     .header-content {
@@ -90,14 +177,14 @@
     }
 
     .site-title {
-      font-family: var(--font-sans);
+      font-family: var(--font-serif);
       font-size: 1.5rem;
       font-weight: 600;
-      letter-spacing: -0.01em;
+      letter-spacing: 0.01em;
     }
 
     .site-title a {
-      color: var(--text-primary);
+      color: var(--text-heading);
       transition: color 0.2s ease;
     }
 
@@ -154,11 +241,12 @@
 
     /* Resume Button */
     .nav-button {
-      background: var(--accent);
-      color: #0a0a0a !important;
-      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--text-primary) !important;
+      font-weight: 700;
       padding: 0.6rem 1.25rem !important;
-      border-radius: 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(169, 68, 95, 0.25);
       transition: all 0.2s ease;
     }
 
@@ -167,7 +255,7 @@
     }
 
     .nav-button:hover {
-      background: var(--accent-soft);
+      background: #EFADBB;
       transform: translateY(-1px);
     }
 
@@ -200,10 +288,24 @@
        Footer
     ======================================== */
     .site-footer {
+      position: relative;
       background: var(--surface-elevated);
       border-top: 1px solid var(--surface-border);
       padding: 2.5rem 0;
       margin-top: auto;
+    }
+
+    /* Seigaiha (wave) band along the top of the footer */
+    .site-footer::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: -21px;
+      height: 20px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'%3E%3Cdefs%3E%3Cg id='s'%3E%3Ccircle r='19.5' fill='%23F3EDE3' stroke='%23E8C3CB'/%3E%3Ccircle r='14' fill='none' stroke='%23E8C3CB'/%3E%3Ccircle r='8.5' fill='none' stroke='%23E8C3CB'/%3E%3Ccircle r='3' fill='none' stroke='%23E8C3CB'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23s' x='20' y='0'/%3E%3Cuse href='%23s' x='0' y='10'/%3E%3Cuse href='%23s' x='40' y='10'/%3E%3Cuse href='%23s' x='20' y='20'/%3E%3Cuse href='%23s' x='0' y='30'/%3E%3Cuse href='%23s' x='40' y='30'/%3E%3C/svg%3E");
+      background-size: 40px 20px;
+      pointer-events: none;
     }
 
     .footer-content {
@@ -269,7 +371,7 @@
         left: 0;
         right: 0;
         bottom: 0;
-        background: rgba(10, 10, 10, 0.98);
+        background: rgba(250, 246, 239, 0.98);
         backdrop-filter: blur(20px);
         -webkit-backdrop-filter: blur(20px);
         flex-direction: column;
@@ -353,6 +455,9 @@
 </head>
 
 <body>
+  <div class="seigaiha-bg" aria-hidden="true"></div>
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
   <!-- Header -->
   <header role="banner" class="site-header">
     <div class="container">
@@ -494,6 +599,32 @@
         });
       }
     });
+  </script>
+
+  <!-- Sakura petals: a few at a time, skipped for reduced-motion users -->
+  <script>
+    (function() {
+      var layer = document.getElementById('petalLayer');
+      if (!layer || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var MAX = window.innerWidth < 768 ? 5 : 10;
+
+      function spawn() {
+        if (document.hidden || layer.childElementCount >= MAX) return;
+        var p = document.createElement('div');
+        var size = 8 + Math.random() * 8;
+        var fall = 9 + Math.random() * 8;
+        p.className = 'petal';
+        p.style.left = (Math.random() * 100) + 'vw';
+        p.style.width = size + 'px';
+        p.style.height = (size * 0.8) + 'px';
+        p.style.opacity = 0.5 + Math.random() * 0.4;
+        p.style.animationDuration = fall + 's, ' + (2.5 + Math.random() * 2) + 's';
+        layer.appendChild(p);
+        setTimeout(function() { p.remove(); }, fall * 1000);
+      }
+
+      setInterval(spawn, 1400);
+    })();
   </script>
 </body>
 </html>

@@ -1,0 +1,25 @@
+# Secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+credentials*.json
+secrets.*
+.npmrc
+.netrc
+
+# Claude Code local settings (may contain personal permissions/paths)
+.claude/settings.local.json
+
+# Jekyll build output and dependencies
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+node_modules/
+
+# OS clutter
+.DS_Store
+Thumbs.db

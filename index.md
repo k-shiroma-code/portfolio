@@ -5,20 +5,20 @@ permalink: /
 ---
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
 
 .home-container {
-  --accent: #a78bfa;
-  --accent-soft: #c4b5fd;
-  --accent-dim: rgba(167, 139, 250, 0.08);
-  --surface: #0a0a0a;
-  --surface-elevated: #111111;
-  --surface-border: #1e1e1e;
-  --surface-border-hover: #2a2a2a;
-  --text-primary: #ececec;
-  --text-secondary: #b0b0b0;
-  --text-muted: #707070;
-  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --accent: #A9445F;
+  --accent-soft: #F4C2CC;
+  --accent-dim: #FBE4E8;
+  --surface: #FAF6EF;
+  --surface-elevated: #FFFDF9;
+  --surface-border: #E6DCCD;
+  --surface-border-hover: #D9C9B4;
+  --text-primary: #2E2A27;
+  --text-secondary: #5E5650;
+  --text-muted: #736A63;
+  font-family: var(--font-sans);
   color: var(--text-primary);
   line-height: 1.6;
   max-width: 900px;
@@ -29,7 +29,7 @@ permalink: /
 }
 
 .home-container h1, .home-container h2, .home-container h3 {
-  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-serif);
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.3;
@@ -75,7 +75,7 @@ permalink: /
   object-fit: cover;
   border-radius: 50%;
   border: 3px solid var(--surface-border);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 8px 32px rgba(46, 42, 39, 0.15);
   flex-shrink: 0;
   transition: border-color 0.3s ease, transform 0.3s ease;
 }
@@ -98,7 +98,7 @@ permalink: /
 .hero-title {
   font-size: 2.6rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #26324F;
   margin: 0 0 6px 0;
   line-height: 1.15;
 }
@@ -195,7 +195,7 @@ permalink: /
 
 .narrative-block:hover::before {
   background: var(--accent);
-  box-shadow: 0 0 12px rgba(167, 139, 250, 0.4);
+  box-shadow: 0 0 12px rgba(169, 68, 95, 0.4);
 }
 
 .narrative-tag {
@@ -222,7 +222,7 @@ permalink: /
 }
 
 .narrative-text .highlight {
-  color: var(--accent-soft);
+  color: var(--accent);
   font-weight: 500;
 }
 
@@ -247,7 +247,7 @@ permalink: /
   font-weight: 500;
   color: var(--accent);
   background: var(--accent-dim);
-  border: 1px solid rgba(167, 139, 250, 0.15);
+  border: 1px solid rgba(169, 68, 95, 0.15);
   padding: 5px 12px;
   border-radius: 6px;
   letter-spacing: 0.02em;
@@ -255,144 +255,14 @@ permalink: /
 }
 
 .interest-tag:hover {
-  background: rgba(167, 139, 250, 0.14);
-  border-color: rgba(167, 139, 250, 0.3);
-}
-
-/* ═══ ELECTRICITY GRID BACKGROUND ═══ */
-.grid-bg {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
-}
-
-.grid-bg canvas {
-  width: 100%;
-  height: 100%;
-}
-
-/* Static dot grid via CSS as base layer */
-.grid-dots {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-  background-image: radial-gradient(circle, rgba(167, 139, 250, 0.15) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
-
-/* Grid lines - very faint */
-.grid-lines {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-  background-image:
-    linear-gradient(rgba(167, 139, 250, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(167, 139, 250, 0.06) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
-
-/* Electric pulse lines */
-.pulse-h, .pulse-v {
-  position: fixed;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0;
-}
-
-.pulse-h {
-  height: 2px;
-  left: 0;
-  width: 100%;
-  background: linear-gradient(90deg,
-    transparent 0%,
-    transparent 30%,
-    rgba(167, 139, 250, 0.4) 45%,
-    rgba(196, 181, 253, 0.7) 50%,
-    rgba(167, 139, 250, 0.4) 55%,
-    transparent 70%,
-    transparent 100%
-  );
-  background-size: 200% 100%;
-}
-
-.pulse-v {
-  width: 2px;
-  top: 0;
-  height: 100%;
-  background: linear-gradient(180deg,
-    transparent 0%,
-    transparent 30%,
-    rgba(167, 139, 250, 0.4) 45%,
-    rgba(196, 181, 253, 0.7) 50%,
-    rgba(167, 139, 250, 0.4) 55%,
-    transparent 70%,
-    transparent 100%
-  );
-  background-size: 100% 200%;
-}
-
-.pulse-h.fire {
-  opacity: 1;
-  animation: pulseSlideH 1.8s ease-out forwards;
-}
-
-.pulse-v.fire {
-  opacity: 1;
-  animation: pulseSlideV 1.8s ease-out forwards;
-}
-
-@keyframes pulseSlideH {
-  0% { background-position: -100% 0; opacity: 1; }
-  80% { opacity: 0.4; }
-  100% { background-position: 200% 0; opacity: 0; }
-}
-
-@keyframes pulseSlideV {
-  0% { background-position: 0 -100%; opacity: 1; }
-  80% { opacity: 0.4; }
-  100% { background-position: 0 200%; opacity: 0; }
-}
-
-/* Node flashes at intersections */
-.grid-node {
-  position: fixed;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0;
-}
-
-.grid-node.flash {
-  animation: nodeFlash 1.2s ease-out forwards;
-}
-
-@keyframes nodeFlash {
-  0% { opacity: 0; transform: scale(0.5); box-shadow: 0 0 0 0 rgba(167, 139, 250, 0); }
-  20% { opacity: 1; transform: scale(2); box-shadow: 0 0 16px 6px rgba(167, 139, 250, 0.4); }
-  100% { opacity: 0; transform: scale(0.5); box-shadow: 0 0 0 0 rgba(167, 139, 250, 0); }
+  background: rgba(169, 68, 95, 0.14);
+  border-color: rgba(169, 68, 95, 0.3);
 }
 
 /* Responsive */
 @media (max-width: 768px) {
   .home-container { padding: 0 20px; }
   .hero-section { padding: 36px 0 28px; }
-  .grid-dots, .grid-lines, .grid-bg { display: none; }
   .hero-top { flex-direction: column; gap: 24px; }
   .hero-intro { text-align: center; }
   .hero-title { font-size: 2rem; }
@@ -403,77 +273,6 @@ permalink: /
 }
 </style>
 
-<div class="grid-dots"></div>
-<div class="grid-lines"></div>
-<div class="grid-bg" id="gridBg"></div>
-
-<script>
-(function() {
-  var gridBg = document.getElementById('gridBg');
-  var GRID = 48;
-
-  function firePulse() {
-    var isHorizontal = Math.random() > 0.5;
-    var el = document.createElement('div');
-
-    if (isHorizontal) {
-      el.className = 'pulse-h';
-      var row = Math.floor(Math.random() * (window.innerHeight / GRID)) * GRID;
-      el.style.top = row + 'px';
-    } else {
-      el.className = 'pulse-v';
-      var col = Math.floor(Math.random() * (window.innerWidth / GRID)) * GRID;
-      el.style.left = col + 'px';
-    }
-
-    gridBg.appendChild(el);
-
-    requestAnimationFrame(function() {
-      el.classList.add('fire');
-    });
-
-    // Spawn 1-2 node flashes along the pulse
-    var nodeCount = Math.random() > 0.5 ? 2 : 1;
-    for (var i = 0; i < nodeCount; i++) {
-      (function(idx) {
-        setTimeout(function() {
-          var node = document.createElement('div');
-          node.className = 'grid-node';
-          if (isHorizontal) {
-            node.style.top = (parseInt(el.style.top) - 2) + 'px';
-            var randCol = Math.floor(Math.random() * (window.innerWidth / GRID)) * GRID;
-            node.style.left = (randCol - 2) + 'px';
-          } else {
-            node.style.left = (parseInt(el.style.left) - 2) + 'px';
-            var randRow = Math.floor(Math.random() * (window.innerHeight / GRID)) * GRID;
-            node.style.top = (randRow - 2) + 'px';
-          }
-          gridBg.appendChild(node);
-          requestAnimationFrame(function() { node.classList.add('flash'); });
-          setTimeout(function() { node.remove(); }, 1400);
-        }, 300 + idx * 400);
-      })(i);
-    }
-
-    setTimeout(function() { el.remove(); }, 2000);
-  }
-
-  // Fire pulses at random intervals
-  function scheduleNext() {
-    var delay = 2000 + Math.random() * 4000;
-    setTimeout(function() {
-      firePulse();
-      scheduleNext();
-    }, delay);
-  }
-
-  // Start after a short delay
-  setTimeout(function() {
-    firePulse();
-    scheduleNext();
-  }, 800);
-})();
-</script>
 
 <div class="home-container">
 
