@@ -182,18 +182,6 @@ permalink: /projects/
   box-shadow: 0 0 12px 4px rgba(169, 68, 95, 0.5);
 }
 
-.tl-icon {
-  width: 32px;
-  height: 32px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.4rem;
-  background: rgba(169, 68, 95, 0.1);
-  border: 1px solid rgba(169, 68, 95, 0.25);
-  border-radius: 8px;
-  margin-bottom: 4px;
-}
 
 .tl-date {
   font-size: 0.7rem;
@@ -553,35 +541,30 @@ permalink: /projects/
   <div class="timeline-track">
     <div class="timeline-scroll" id="tlScroll">
       <button class="tl-card" data-target="proj-energy-ds3">
-        <div class="tl-icon">⚡</div>
         <div class="tl-date">Jan 2026 — Mar 2026</div>
         <div class="tl-title">Global Energy Dashboard</div>
         <p class="tl-blurb">EV adoption vs. oil import dependencies across countries.</p>
       </button>
 
       <button class="tl-card" data-target="proj-evocharge">
-        <div class="tl-icon">🔋</div>
         <div class="tl-date">2025</div>
         <div class="tl-title">EvoCharge</div>
         <p class="tl-blurb">EV charging energy & cost predictor for California.</p>
       </button>
 
       <button class="tl-card" data-target="proj-pulsepanion">
-        <div class="tl-icon">🏆</div>
         <div class="tl-date">2025 · Ai4Purpose</div>
         <div class="tl-title">Pulsepanion</div>
         <p class="tl-blurb">1st place AI healthcare tool analyzing 18 months of patient data.</p>
       </button>
 
       <button class="tl-card" data-target="proj-segmentation">
-        <div class="tl-icon">📊</div>
         <div class="tl-date">2024</div>
         <div class="tl-title">Customer Segmentation</div>
         <p class="tl-blurb">RFM analysis on 500K+ retail transactions; 5 segments uncovered.</p>
       </button>
 
       <button class="tl-card" data-target="proj-uefa">
-        <div class="tl-icon">⚽</div>
         <div class="tl-date">2024 · CSUF REU</div>
         <div class="tl-title">UEFA Euro 2024 Analytics</div>
         <p class="tl-blurb">Match outcome prediction with ELO ratings + XGBoost.</p>
@@ -600,7 +583,7 @@ permalink: /projects/
 <article class="project-card" id="proj-energy-ds3">
   <div class="project-header">
     <h2 class="project-title">Global Energy Transitions Dashboard</h2>
-    <span class="project-badge">📍 UCSD Center for Energy Research</span>
+    <span class="project-badge">UCSD Center for Energy Research</span>
   </div>
 
   <p class="project-description">
@@ -699,7 +682,7 @@ permalink: /projects/
 <article class="project-card" id="proj-pulsepanion">
   <div class="project-header">
     <h2 class="project-title">Pulsepanion</h2>
-    <span class="project-badge">🏆 1st Place — 2025 Ai4Purpose Hackathon</span>
+    <span class="project-badge">1st Place — 2025 Ai4Purpose Hackathon</span>
   </div>
 
   <p class="project-description">
