@@ -280,7 +280,7 @@ permalink: /
   <div class="hero-top">
     <div class="profile-container">
       <img
-        src="{{ site.baseurl }}/assets/img/IMG_9510.jpg"
+        src="{{ site.baseurl }}/assets/img/profile.jpg"
         alt="Kyle Shiroma"
         class="hero-image"
         id="profilePic"
